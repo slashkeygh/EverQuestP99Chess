@@ -1,0 +1,2 @@
+python-chess>=1.999
+pyperclip>=1.8
